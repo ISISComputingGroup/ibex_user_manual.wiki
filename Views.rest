@@ -23,6 +23,10 @@ Log Plotter
    The Log Plotter View allows you to plot a strip-chart graph of any block or process variable.
 Motors
    The Motors View displays the status of all motors connected to the instrument control PC.  You can also control all motors from this view.  The Motors View is most useful for instruments with large numbers of motors.
+NICOS Scripting
+   The NICOS Scripting View implements a script server that allows for more scripting functionality than can be found in the scripting view.  More information can be found [[here|genie_python_and_ibex/genie_python_and_ibex.pptx]].
+Script Generator
+   This has not yet been fully implemented.
 Scripting
    Selecting the Scripting View displays a Python console, allowing you to load and execute Python or genie_python scripts.  See [[CreateandManageScripts]] for further details.
 Synoptic
