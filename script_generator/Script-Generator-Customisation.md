@@ -1,3 +1,11 @@
-## Want your script definitions to be loaded from or your scripts to be generated to a different place on the file system?
 
-We may be able to set that up for you if you are on an instrument. Please let us know at ISISExperimentControls@stfc.ac.uk
+> [!IMPORTANT]
+> **The IBEX user manual has moved!**
+>
+> In June 2025 the user manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_user_manual/](https://isiscomputinggroup.github.io/ibex_user_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (June 2025), this page was moved to a page titled **["Script Generator customization"](https://isiscomputinggroup.github.io/ibex_user_manual/script_generator/Script-Generator-Customisation)** in the new manual.

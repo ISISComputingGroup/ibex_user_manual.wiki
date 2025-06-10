@@ -1,7 +1,11 @@
-Owing to the highly varied nature of the instruments that IBEX supports, some instruments have specific guidance for particular operations.
 
-[[Guidance on Writing Scripts for the Muon Front End]]
-
-[[Engin-X sample stack]]
-
-[[IMAT motors|IMAT-motors]]
+> [!IMPORTANT]
+> **The IBEX user manual has moved!**
+>
+> In June 2025 the user manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_user_manual/](https://isiscomputinggroup.github.io/ibex_user_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (June 2025), this page was moved to a page titled **["Instrument-specific guidance"](https://isiscomputinggroup.github.io/ibex_user_manual/Instrument-Specific-Guidance)** in the new manual.

@@ -1,15 +1,11 @@
-Guide on Lakeshore 340 excitation thresholds.
 
-To use a file set the configuration macros of the IOC to be `USE_EXCITATION_THRESHOLD_FILE` to be YES and `EXCITATION_THRESHOLD_FILE` to your file name e.g. `Parameters.txt`.
-
-They are loaded from the instrument config area for example on MUSR `Instrument\Settings\config\NDXMUSR\configurations\excitation_thresholds`. They are `.txt` files where each line is a pair of temperature threshold and excitation value in that order separated by a comma, for example:
-
-```
-20,30 nA
-15,1 mV
-18,100 nA
-```
-
-The file is read from top to bottom and the first temperature threshold that is greater than the temperature setpoint on the lakeshore 340 is the line that is selected. Subsequently, the IOC will wait for the temperature to reach the setpoint and then set the excitation to the value on the same file line as the matching temperature threshold. If no temperature threshold is found to match the file then the last excitation listed in the file will be set.
-
-If the set file contains invalid values or does not exist then the OPI will display this on the excitations tab. 
+> [!IMPORTANT]
+> **The IBEX user manual has moved!**
+>
+> In June 2025 the user manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_user_manual/](https://isiscomputinggroup.github.io/ibex_user_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (June 2025), this page was moved to a page titled **["Lakeshore 340"](https://isiscomputinggroup.github.io/ibex_user_manual/device_specific/Lakeshore-340)** in the new manual.

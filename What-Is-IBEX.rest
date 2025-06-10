@@ -1,28 +1,13 @@
-IBEX is the name of a suite of software which helps to control the beamlines for experiments at ISIS, as well as generating the data files which are then digested and made available via the ISIS Data Gateway (https://data.isis.stfc.ac.uk/datagateway).
 
-IBEX consists of a server and Graphical User Interface (GUI) system, which can be run on separate computers if appropriate. 
+IMPORTANT
+~~~~~~~~~
 
-IBEX uses python as its scripting language. genie_python is a python library that allows the scripts written for IBEX to match closely in format to those in the previous control system used at ISIS.
+**The IBEX user manual has moved!**
 
-.. contents:: **Contents**
+In June 2025 the user manual was migrated to a new platform. The new location is https://isiscomputinggroup.github.io/ibex_user_manual/
 
-The IBEX Server
----------------
+This wiki is no longer in use; this page only remains as a pointer to the new location.
 
-You can find out more about the IBEX server here: https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Key-Concepts-in-IBEX#id4
+---
 
-The IBEX GUI
-------------
-
-Using the IBEX GUI is the primary focus of this whole manual, as it is through the GUI that you will typically interact with IBEX.
-
-Introduction to genie_python
-------------------------------------------------
-
-A full reference to genie_python is available here: http://shadow.nd.rl.ac.uk/genie_python/sphinx/genie_python.html.
-
-Previous Instrument Control at ISIS
-------------------------------------------------
-You can find out more about the previous control system, SECI, and how it relates to IBEX here: https://github.com/ISISComputingGroup/ibex_user_manual/wiki/Previous-Instrument-Control-at-ISIS-%E2%80%90-SECI
-
-
+At the time of migration (June 2025), this page was moved to a page titled `What is IBEX <https://isiscomputinggroup.github.io/ibex_user_manual/introduction/What-Is-IBEX>`_ in the new manual.

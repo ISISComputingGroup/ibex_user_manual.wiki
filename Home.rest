@@ -1,31 +1,13 @@
-[[What Is IBEX|What-Is-IBEX]]
 
-[[Getting Help / Reporting Problems|FAQ#how-do-i-report-a-problem-or-get-help-with-ibex]]
+IMPORTANT
+~~~~~~~~~
 
-[[Installing IBEX|Installing-IBEX]]
+**The IBEX user manual has moved!**
 
-[[Starting And Stopping IBEX|Starting-and-Stopping-IBEX]]
+In June 2025 the user manual was migrated to a new platform. The new location is https://isiscomputinggroup.github.io/ibex_user_manual/
 
-[[Key Concepts in IBEX|Key-Concepts-in-IBEX]]
+This wiki is no longer in use; this page only remains as a pointer to the new location.
 
-[[IBEX GUI Features|IBEX-GUI-Features]]
+---
 
-[[How To Do Things In IBEX|How-To-Do-Things-In-IBEX]]
-
-[[Scripting]]
-
-[[The IBEX Script Generator|The-IBEX-Script-Generator]]
-
-[[Instrument Specific Guidance|Instrument-Specific-Guidance]]
-
-[[Device Specific Guidance|Device-Specific-Guidance]]
-
-[[The Web Dashboard|The-Web-Dashboard]]
-
-[[FAQ]] Including scripting
-
-[[Glossary]]
-
-
-
-
+At the time of migration (June 2025), this page was moved to a page titled `Home <https://isiscomputinggroup.github.io/ibex_user_manual/>`_ in the new manual.

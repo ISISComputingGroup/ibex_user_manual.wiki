@@ -1,7 +1,11 @@
-If you are writing script definitions please check out [[Writing Script Definitions]].
 
-If you are using predefined script definitions to generate scripts please check out [[Using the Script Generator]]
-
-If you are having issues see [[Troubleshooting the Script Generator]]
-
-If you would like the script generator to load script definitions from or generate scripts to different areas please check out [[Script Generator Customisation]]
+> [!IMPORTANT]
+> **The IBEX user manual has moved!**
+>
+> In June 2025 the user manual was migrated to a new platform. The new location is **[https://isiscomputinggroup.github.io/ibex_user_manual/](https://isiscomputinggroup.github.io/ibex_user_manual/)**. 
+>
+> This wiki is no longer in use; this page only remains as a pointer to the new location.
+>
+> ---
+>
+> At the time of migration (June 2025), this page was moved to a page titled **["Script Generator"](https://isiscomputinggroup.github.io/ibex_user_manual/Script-Generator)** in the new manual.

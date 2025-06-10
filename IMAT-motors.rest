@@ -1,12 +1,13 @@
-There are many motors on IMAT this page contains some details about what happens if there is a power cut.
 
-Jaws
-----
+IMPORTANT
+~~~~~~~~~
 
-There are jaws on Galil 1 (axis 5,6,7,8) and then all axes on Galil controllers 2 and 3. These all have homing routines and can be homed together (there is a script :code:`g.home_`) which will home all axis. If the axis appears not to move the IOC should be restarted; this will reload programs and settings into the Galil controller.
+**The IBEX user manual has moved!**
 
-Sample Stack
-------------
+In June 2025 the user manual was migrated to a new platform. The new location is https://isiscomputinggroup.github.io/ibex_user_manual/
 
-The sample stack Sample Stack X and Sample Stack Y use absolute encoders. After a power cut the IOC should be restarted and then it needs to be reset. Currently to do this drill down to the more details level and then click ueip (use encoder if present) No then yes. This resets the motor steps in the Galil controller and thus allows the motor to move.
+This wiki is no longer in use; this page only remains as a pointer to the new location.
 
+---
+
+At the time of migration (June 2025), this page was moved to a page titled `IMAT Motors <https://isiscomputinggroup.github.io/ibex_user_manual/inst_specific/IMAT-motors>`_ in the new manual.

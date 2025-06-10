@@ -1,7 +1,13 @@
-The Banner is located at the bottom of the IBEX GUI window.
 
-The Banner displays information about the current status of the IBEX GUI. For instance, it displays the name of the current configuration.
+IMPORTANT
+~~~~~~~~~
 
-The Banner also displays important status information about selected devices on an instrument. It is customisable on an instrument by instrument basis. For example, on LARMOR, the Banner is customised to display a message indicating whether any motors are moving and to display a message if the bump strip has been tripped. On IMAT, the Banner is customised to display the current position of the beam attenuator device.
+**The IBEX user manual has moved!**
 
-Please discuss how you would like the Banner to be customised for your instrument with the Experiment Controls team.
+In June 2025 the user manual was migrated to a new platform. The new location is https://isiscomputinggroup.github.io/ibex_user_manual/
+
+This wiki is no longer in use; this page only remains as a pointer to the new location.
+
+---
+
+At the time of migration (June 2025), this page was moved to a page titled `Banner <https://isiscomputinggroup.github.io/ibex_user_manual/gui/Banner>`_ in the new manual.

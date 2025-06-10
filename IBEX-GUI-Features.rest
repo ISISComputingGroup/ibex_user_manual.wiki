@@ -1,19 +1,13 @@
-.. image:: ibex_client_e4_zoom.png
-   :target: ibex_client_large.png
 
-This section summarises the main features of IBEX as presented by the IBEX GUI client.
+IMPORTANT
+~~~~~~~~~
 
-You might find it helpful to refer to the schematic view below of the IBEX UI while reading this section.
+**The IBEX user manual has moved!**
 
-.. image:: IBEX_E4_schematic.png
-   :target: IBEX_E4_schematic.png
+In June 2025 the user manual was migrated to a new platform. The new location is https://isiscomputinggroup.github.io/ibex_user_manual/
 
-[[Menu Bar]]
+This wiki is no longer in use; this page only remains as a pointer to the new location.
 
-[[Dashboard]]
+---
 
-[[Blocks and Groups]]
-
-[[Views]]
-
-[[Banner|Banner]]
+At the time of migration (June 2025), this page was moved to a page titled `IBEX GUI <https://isiscomputinggroup.github.io/ibex_user_manual/IBEX-GUI-Features>`_ in the new manual.

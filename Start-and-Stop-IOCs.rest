@@ -1,15 +1,13 @@
-In `EPICS <http://www.aps.anl.gov/epics/>`_ an IOC is a component which controls hardware devices.  In IBEX, we use IOCs to control sample environment devices attached to instruments. The acronym IOC stands for Input/Output Controller.  As the name suggests, an IOC controls the communication between a hardware device and other parts of IBEX.
 
-In order to communicate with a hardware device, the corresponding IOC must be running.  The ``IOC`` menu in IBEX provides the means to start IOCs (and to stop IOCs, when they are no longer required).
+IMPORTANT
+~~~~~~~~~
 
-Starting or Stopping an IOC
----------------------------
-To start, stop or restart an IOC:
+**The IBEX user manual has moved!**
 
-#. Select ``Start/Stop IOCs`` from the ``IOC`` menu.
-#. IBEX displays a dialog containing a list of all the IOCs available on the instrument.  The list shows whether each IOC is running or stopped.
-#. Find the IOC you want in the list and use the buttons at the bottom to start, stop or restart that IOC.
+In June 2025 the user manual was migrated to a new platform. The new location is https://isiscomputinggroup.github.io/ibex_user_manual/
 
-It might take a few moments from pressing the button for the selected IOC to fully start itself up or fully shut itself down.  You might also see a number of messages written to the IOC Log (see [[Views]]) as the IOC starts up or shuts down.
+This wiki is no longer in use; this page only remains as a pointer to the new location.
 
-**Note**: The effect of auto-restart has no effect on the stop action. Stop will stop the IOC and it will not restart.
+---
+
+At the time of migration (June 2025), this page was moved to a page titled `Start and Stop IOCs <https://isiscomputinggroup.github.io/ibex_user_manual/how_to/Start-and-Stop-IOCs>`_ in the new manual.

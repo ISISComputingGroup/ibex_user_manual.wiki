@@ -1,16 +1,13 @@
-This page contains information for a user on specific devices. The devices on this page have caused trouble or have some subtleties. If you are having trouble with a device and it is not listed below please let us know which device and what your issues were so that we can document it below.
 
-[[Eurotherm]]
+IMPORTANT
+~~~~~~~~~
 
-[[Engin-X sample stack]]
+**The IBEX user manual has moved!**
 
-[[FZJ Fermi Chopper]]
+In June 2025 the user manual was migrated to a new platform. The new location is https://isiscomputinggroup.github.io/ibex_user_manual/
 
-[[Kepco Power Supply]]
+This wiki is no longer in use; this page only remains as a pointer to the new location.
 
-[[Matplotlib]]
+---
 
-[[Lakeshore 340]]
-
-[[Reflectometry server and custom view|Reflectometry-View]]
-
+At the time of migration (June 2025), this page was moved to a page titled `Device-specific guidance <https://isiscomputinggroup.github.io/ibex_user_manual/Device-Specific-Guidance>`_ in the new manual.

@@ -1,28 +1,13 @@
-There is a block name helper which can save you typing block names as strings and potentially making mistakes. This can be imported into your script or console with:
 
-```
-from genie_python import BLOCK_NAMES as b
-```
+IMPORTANT
+~~~~~~~~~
 
-usually as part of the genie import:
+**The IBEX user manual has moved!**
 
-```
-from genie_python import genie as g, BLOCK_NAMES as b
-```
+In June 2025 the user manual was migrated to a new platform. The new location is https://isiscomputinggroup.github.io/ibex_user_manual/
 
-The typing `b.` will give you a list of current blocks; in the console you need to press tab. This can be used in place of a normal string in something like cget. For example
+This wiki is no longer in use; this page only remains as a pointer to the new location.
 
-```
-from genie_python import genie as g, BLOCK_NAMES as b
+---
 
-g.cset(b.TEMP, 10)
-g.cget(b.TEMP)
-g.show(b.TEMP)
-```
-
-Advanced
---------
-
-1. If the block asked for is not in the current configuration this will still returns the block name and in addition will print a warning.
-
-2. Python has a few keywords and these can not be used in the `b.` syntax. If you have a block called this it will be replaced by the same name suffixed with two underscores. For example a block called `while` would be referred to be `b.while__`.
+At the time of migration (June 2025), this page was moved to a page titled `Block Names Helper <https://isiscomputinggroup.github.io/ibex_user_manual/scripting/Block-names-helper>`_ in the new manual.
